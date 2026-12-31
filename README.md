@@ -118,9 +118,9 @@ There is no single correct number. Start here, then tune until the simulated joi
 
 | Value | How we get it | Result |
 |---|---|---|
-| Wheel radius | 165 mm ÷ 2 | 0.0825 m |
-| Wheel speed at 0.8 m/s | 0.8 ÷ 0.0825 | 9.7 rad/s |
-| The same in degrees | 9.7 × 57.3 | 556 °/s |
+| Wheel radius | 150 mm ÷ 2 | 0.075 m |
+| Wheel speed at 0.8 m/s | 0.8 ÷ 0.075 | 10.67 rad/s |
+| The same in degrees | 10.67 × 57.3 | 611 °/s |
 | Torque limit, each wheel | From the datasheet | 22 N·m rated, 60 N·m peak |
 
 > [!WARNING]
@@ -175,7 +175,7 @@ Put the exported files in their own folder, separate from your scenes. Then drag
 |---|---|
 | **1. Let it settle** | It drops slightly, then stays still |
 | **2. Turn one wheel slowly** | Only that wheel turns, in the right direction |
-| **3. Drive straight** | One wheel turn moves our base about 0.52 m (`π × 0.165`) |
+| **3. Drive straight** | One wheel turn moves our base about 0.47 m (`π × 0.15`) |
 | **4. Turn on the spot** | Wheels turn opposite ways, and the castors follow |
 | **5. Stop from full speed** | It stops without tipping or bouncing |
 
